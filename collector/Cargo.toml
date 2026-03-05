@@ -1,0 +1,27 @@
+[package]
+name = "poly-stream-collector"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+poly-stream-common = { path = "../common" }
+poly-stream-storage = { path = "../storage" }
+
+anyhow.workspace = true
+tokio.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+reqwest.workspace = true
+tungstenite.workspace = true
+tokio-tungstenite.workspace = true
+futures.workspace = true
+chrono.workspace = true
+tracing.workspace = true
+
+# [dependencies.polymarket-client-sdk]
+# git = "https://github.com/Polymarket/polymarket-client-sdk"
+# tag = "v0.4"
+
+# TODO: Add proper Polymarket SDK dependency or use pmxt

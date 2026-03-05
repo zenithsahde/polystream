@@ -1,0 +1,63 @@
+[database]
+type = "duckdb"
+host = "localhost"
+port = 5432
+name = "poly_stream"
+
+[polygon]
+rpc_url = "https://polygon.drpc.org"
+
+[collection]
+auto_discover = true
+tags = ["crypto", "politics"]
+wallet_watch = []
+
+[collector]
+enabled = true
+buffer_size = 1000
+flush_interval_ms = 1000
+
+[collector.ws]
+url = "wss://ws-subscriptions-clob.polymarket.com/ws/market"
+reconnect_delay_ms = 5000
+max_reconnect_attempts = 10
+
+[subscriptions]
+markets = []
+wallets = []
+
+[storage]
+compress = true
+backup_enabled = false
+
+[ai]
+enabled = true
+default_provider = "anthropic"
+
+[ai.providers.anthropic]
+api_key = "${ANTHROPIC_API_KEY}"
+default_model = "claude-sonnet-4-20250514"
+# url = "https://api.anthropic.com"  # Optional: custom API endpoint
+
+[ai.providers.openai]
+api_key = "${OPENAI_API_KEY}"
+default_model = "gpt-4o"
+# url = "https://api.openai.com/v1"  # Optional: OpenAI-compatible endpoint
+
+[ai.providers.deepseek]
+api_key = "${DEEPSEEK_API_KEY}"
+default_model = "deepseek-chat"
+
+[ai.providers.ollama]
+default_model = "llama2"
+url = "http://localhost:11434"
+
+[ai.default]
+temperature = 0.7
+max_tokens = 4096
+
+[monitoring]
+alert_enabled = false
+
+[daemon]
+enabled = false

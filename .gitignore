@@ -1,0 +1,46 @@
+# Rust build outputs
+/target/
+**/target/
+
+# Rust lockfile (workspace policy)
+Cargo.lock
+
+# Local environment files
+.env
+.env.*
+
+# Local runtime config files (may contain API keys)
+*.toml
+!Cargo.toml
+!**/Cargo.toml
+!*.example.toml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Test output files
+*.csv
+*.parquet
+
+# Deploy keys (keep .pub)
+deploy_key
+id_*
+!*.pub
+
+# AI memory / local state
+ai_memory/
+
+# Cargo home cache
+.cargo-home/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo

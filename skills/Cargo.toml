@@ -1,0 +1,19 @@
+[package]
+name = "poly-stream-skills"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+poly-stream-common = { path = "../common" }
+poly-stream-collector = { path = "../collector" }
+poly-stream-storage = { path = "../storage" }
+
+anyhow.workspace = true
+tokio.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+toml.workspace = true
+tracing.workspace = true
+uuid.workspace = true
